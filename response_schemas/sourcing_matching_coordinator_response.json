@@ -1,0 +1,66 @@
+{
+  "agent_name": "Sourcing & Matching Coordinator",
+  "agent_id": "69a0ae4a50d509e81848985b",
+  "description": "Coordinates the candidate sourcing and matching workflow \u2014 routes job description to sourcing sub-agent, then passes results to matching sub-agent, and aggregates a final ranked shortlist",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "ranked_shortlist": [
+      {
+        "name": "string",
+        "current_role": "string",
+        "company": "string",
+        "overall_score": "number",
+        "skills_score": "number",
+        "experience_score": "number",
+        "cultural_fit_score": "number",
+        "matched_skills": [
+          "string"
+        ],
+        "missing_skills": [
+          "string"
+        ],
+        "experience_years": "number",
+        "location": "string",
+        "source": "string",
+        "recommendation": "string",
+        "reasoning": "string",
+        "is_recommended": "boolean"
+      }
+    ],
+    "sourcing_summary": "string",
+    "matching_summary": "string",
+    "total_sourced": "number",
+    "total_recommended": "number"
+  },
+  "example_response": {
+    "ranked_shortlist": [
+      {
+        "name": "sample string",
+        "current_role": "sample string",
+        "company": "sample string",
+        "overall_score": 0,
+        "skills_score": 0,
+        "experience_score": 0,
+        "cultural_fit_score": 0,
+        "matched_skills": [
+          "sample string"
+        ],
+        "missing_skills": [
+          "sample string"
+        ],
+        "experience_years": 0,
+        "location": "sample string",
+        "source": "sample string",
+        "recommendation": "sample string",
+        "reasoning": "sample string",
+        "is_recommended": false
+      }
+    ],
+    "sourcing_summary": "sample string",
+    "matching_summary": "sample string",
+    "total_sourced": 0,
+    "total_recommended": 0
+  }
+}

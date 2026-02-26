@@ -1,0 +1,56 @@
+{
+  "agent_name": "Interview Analysis Agent",
+  "agent_id": "69a0ae8951a1c82d31ae40ba",
+  "description": "Analyzes interview transcripts and notes to compile structured, unbiased evaluation reports covering technical competency, behavioral indicators, communication skills, and overall recommendation",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "interview_date": "string",
+    "technical_score": "number",
+    "problem_solving_score": "number",
+    "communication_score": "number",
+    "leadership_score": "number",
+    "cultural_fit_score": "number",
+    "overall_score": "number",
+    "positive_indicators": [
+      "string"
+    ],
+    "negative_indicators": [
+      "string"
+    ],
+    "notable_responses": [
+      "string"
+    ],
+    "recommendation": "string",
+    "recommendation_reasoning": "string",
+    "reference_check_areas": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "interview_date": "sample string",
+    "technical_score": 0,
+    "problem_solving_score": 0,
+    "communication_score": 0,
+    "leadership_score": 0,
+    "cultural_fit_score": 0,
+    "overall_score": 0,
+    "positive_indicators": [
+      "sample string"
+    ],
+    "negative_indicators": [
+      "sample string"
+    ],
+    "notable_responses": [
+      "sample string"
+    ],
+    "recommendation": "sample string",
+    "recommendation_reasoning": "sample string",
+    "reference_check_areas": [
+      "sample string"
+    ]
+  }
+}

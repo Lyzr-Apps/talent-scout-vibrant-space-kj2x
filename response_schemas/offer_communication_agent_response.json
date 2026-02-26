@@ -1,0 +1,38 @@
+{
+  "agent_name": "Offer Communication Agent",
+  "agent_id": "69a0aea850d509e818489865",
+  "description": "Drafts personalized, professional offer emails incorporating finalized compensation details, role information, and next steps, then sends via Gmail upon recruiter approval",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "email_subject": "string",
+    "email_body": "string",
+    "recipient_email": "string",
+    "candidate_name": "string",
+    "role": "string",
+    "send_status": "string",
+    "key_details_included": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "email_subject": "sample string",
+    "email_body": "sample string",
+    "recipient_email": "sample string",
+    "candidate_name": "sample string",
+    "role": "sample string",
+    "send_status": "sample string",
+    "key_details_included": [
+      "sample string"
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

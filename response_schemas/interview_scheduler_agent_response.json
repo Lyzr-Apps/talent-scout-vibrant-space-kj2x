@@ -1,0 +1,44 @@
+{
+  "agent_name": "Interview Scheduler Agent",
+  "agent_id": "69a0aea76aee9df3d79b26b5",
+  "description": "Automates interview scheduling by finding available calendar slots, creating calendar events with all participants, and sending confirmation communications",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "scheduled_interviews": [
+      {
+        "candidate_name": "string",
+        "interviewer": "string",
+        "date": "string",
+        "time": "string",
+        "duration": "string",
+        "location": "string",
+        "status": "string"
+      }
+    ],
+    "scheduling_summary": "string",
+    "conflicts_found": "boolean",
+    "alternative_slots": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "scheduled_interviews": [
+      {
+        "candidate_name": "sample string",
+        "interviewer": "sample string",
+        "date": "sample string",
+        "time": "sample string",
+        "duration": "sample string",
+        "location": "sample string",
+        "status": "sample string"
+      }
+    ],
+    "scheduling_summary": "sample string",
+    "conflicts_found": false,
+    "alternative_slots": [
+      "sample string"
+    ]
+  }
+}

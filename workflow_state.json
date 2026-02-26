@@ -1,0 +1,63 @@
+{
+  "agents": {
+    "sourcing_agent": {
+      "id": "69a0ae3650d509e818489857",
+      "name": "Candidate Sourcing Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "type": "sub_agent"
+    },
+    "matching_agent": {
+      "id": "69a0ae3751a1c82d31ae40b2",
+      "name": "Candidate Matching Agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "type": "sub_agent"
+    },
+    "coordinator_agent": {
+      "id": "69a0ae4a50d509e81848985b",
+      "name": "Sourcing & Matching Coordinator",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "type": "manager",
+      "managed_agents": ["69a0ae3650d509e818489857", "69a0ae3751a1c82d31ae40b2"]
+    },
+    "evaluation_agent": {
+      "id": "69a0ae88315bb364c6d6466e",
+      "name": "Candidate Evaluation Agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "type": "independent"
+    },
+    "scheduler_agent": {
+      "id": "69a0aea76aee9df3d79b26b5",
+      "name": "Interview Scheduler Agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "type": "independent",
+      "tools": ["GOOGLECALENDAR_LIST_CALENDARS", "GOOGLECALENDAR_FIND_FREE_SLOTS", "GOOGLECALENDAR_CREATE_EVENT", "GOOGLECALENDAR_FIND_EVENT"]
+    },
+    "analysis_agent": {
+      "id": "69a0ae8951a1c82d31ae40ba",
+      "name": "Interview Analysis Agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "type": "independent"
+    },
+    "negotiation_agent": {
+      "id": "69a0ae89315bb364c6d64672",
+      "name": "Compensation Negotiation Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "type": "independent"
+    },
+    "offer_agent": {
+      "id": "69a0aea850d509e818489865",
+      "name": "Offer Communication Agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "type": "independent",
+      "tools": ["GMAIL_SEND_EMAIL"]
+    }
+  }
+}

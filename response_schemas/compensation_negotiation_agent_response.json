@@ -1,0 +1,50 @@
+{
+  "agent_name": "Compensation Negotiation Agent",
+  "agent_id": "69a0ae89315bb364c6d64672",
+  "description": "Manages salary and benefits discussions within defined budget constraints, analyzes market compensation data, balances candidate expectations with organizational limits, and recommends optimal offer packages",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "role": "string",
+    "market_analysis": "string",
+    "recommended_base_salary": "number",
+    "recommended_bonus": "string",
+    "recommended_equity": "string",
+    "signing_bonus": "string",
+    "benefits_highlights": [
+      "string"
+    ],
+    "total_compensation": "string",
+    "competitiveness_score": "number",
+    "negotiation_talking_points": [
+      "string"
+    ],
+    "counter_offer_strategies": [
+      "string"
+    ],
+    "budget_fit_analysis": "string"
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "role": "sample string",
+    "market_analysis": "sample string",
+    "recommended_base_salary": 0,
+    "recommended_bonus": "sample string",
+    "recommended_equity": "sample string",
+    "signing_bonus": "sample string",
+    "benefits_highlights": [
+      "sample string"
+    ],
+    "total_compensation": "sample string",
+    "competitiveness_score": 0,
+    "negotiation_talking_points": [
+      "sample string"
+    ],
+    "counter_offer_strategies": [
+      "sample string"
+    ],
+    "budget_fit_analysis": "sample string"
+  }
+}
